@@ -1,0 +1,18 @@
+name = "ship-challenge-list"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "dist"
+
+[[kv_namespaces]]
+binding = "SCL_KV"
+id = "your-kv-namespace-id"
+preview_id = "your-preview-kv-namespace-id"
+
+[vars]
+DISCORD_CLIENT_ID = "your-discord-client-id"
+DISCORD_CLIENT_SECRET = "your-discord-client-secret"
+DISCORD_REDIRECT_URI = "https://your-domain.com/callback"
+JWT_SECRET = "your-super-secret-jwt-key-change-in-production"
+SITE_URL = "https://your-domain.com"
+
+[build]
+command = "npm run build"

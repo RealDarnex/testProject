@@ -1,0 +1,58 @@
+# Ship Challenge List - Packs Configuration
+# Edit this file to manage challenge packs
+# Each pack can have multiple levels, requirements, and rewards
+
+packs:
+  # Example pack - Extreme Challenges
+  - id: extreme-challenges
+    name: "Extreme Challenges"
+    displayName: "Extreme Challenges"
+    description: "The most difficult ship challenges that push the limits of possibility. Only the elite can verify these."
+    color: "#ef4444"
+    icon: "skull"
+    levels:
+      - "extreme-demo-1"
+      - "extreme-demo-2"
+    requiredFor: "Grandmaster Rank"
+    reward: "Extreme Verifier Badge"
+
+  # Example pack - Timing Challenges
+  - id: timing-challenges
+    name: "Timing Challenges"
+    displayName: "Timing Challenges"
+    description: "Precision-based challenges requiring frame-perfect inputs and impeccable timing."
+    color: "#f97316"
+    icon: "zap"
+    levels:
+      - "timing-demo-1"
+      - "timing-demo-2"
+    requiredFor: "Timing Master Title"
+    reward: "Timing Badge"
+
+  # Example pack - Nerf Challenges
+  - id: nerf-challenges
+    name: "Nerf Challenges"
+    displayName: "Nerf Challenges"
+    description: "Challenges designed around nerfed mechanics, testing adaptability and creativity."
+    color: "#8b5cf6"
+    icon: "gem"
+    levels:
+      - "nerf-demo-1"
+    requiredFor: "Nerf Specialist Rank"
+    reward: "Nerf Badge"
+
+  # Example pack - Community Pack
+  - id: community-pack
+    name: "Community Pack"
+    displayName: "Community Pack"
+    description: "Challenges created and curated by the community. Submit your own!"
+    color: "#0ea5e9"
+    icon: "package"
+    levels: []
+    requiredFor: "Community Contributor"
+    reward: "Contributor Badge"
+
+# Pack icons available: package, trophy, star, zap, skull, crown, gem, flame
+# Colors should be valid hex color codes
+# Levels should reference level IDs from the system
+# requiredFor and reward are display fields for UI
